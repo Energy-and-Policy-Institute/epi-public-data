@@ -4,12 +4,12 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2026,Southern Company,DGA,400000,2
 2026,Avangrid,DGA,360000,6
 2026,Dominion Energy,RSLC,350000,4
+2026,Vistra Energy,DGA,335000,4
 2026,Dominion Energy,RAGA,300000,2
 2026,Dominion Energy,DGA,290000,3
 2026,NextEra,DGA,277075,10
 2026,Duke Energy,RSLC,267500,4
 2026,Pinnacle West Capital,DGA,265000,2
-2026,Vistra Energy,DGA,260000,2
 2026,Pinnacle West Capital,GOPAC,255000,5
 2026,Duke Energy,GOPAC,250000,2
 2026,Southern Company,RGA,250000,2
@@ -46,7 +46,6 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2026,NRG Energy,RAGA,90000,4
 2026,AES Corporation,DGA,80000,3
 2026,Berkshire Hathaway Energy,RAGA,75000,2
-2026,FirstEnergy,DGA,75000,2
 2026,NextEra,DLCC,75000,2
 2026,American Gas Association,RSLC,70000,3
 2026,Fortis,DGA,70000,4
@@ -56,6 +55,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2026,PG&E Corp,DAGA,54750,2
 2026,American Gas Association,RGA,50000,2
 2026,Dominion Energy,DLCC,50000,1
+2026,HOPE GAS INC,RGA,50000,1
 2026,NRG Energy,DAGA,50000,1
 2026,NRG Energy,RSLC,50000,2
 2026,Nuclear Energy Institute,DLCC,50000,1
@@ -537,16 +537,16 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2022,NRG Energy,RSLC,25000,1
 2022,Nuclear Energy Institute,DAGA,25000,1
 2022,Nuclear Energy Institute,RAGA,25000,1
-2022,South Jersey Gas,DGA,25000,1
+2022,The Infrastructure Investments Fund,DGA,25000,1
 2022,Vistra Energy,RAGA,25000,1
 2022,American Gas Association,RGA,20000,1
 2022,Calpine,GOPAC,20000,1
 2022,NiSource,RGA,20000,1
 2022,Puget Energy,RSLC,20000,2
+2022,Enbridge,DGA,17500,3
 2022,American Gas Association,DAGA,15000,1
 2022,Emera,RAGA,15000,1
 2022,Southwest Gas Holdings,GOPAC,15000,2
-2022,Enbridge,DGA,12500,2
 2022,PPL Corporation,RAGA,11000,3
 2022,Southwest Gas Holdings,RGA,10900,3
 2022,AES Corporation,DGA,10000,1
@@ -631,6 +631,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2021,CMS Energy,DGA,25000,1
 2021,CenterPoint Energy,RGA,25000,1
 2021,Edison Electric Institute,DAGA,25000,1
+2021,Enbridge,RGA,25000,1
 2021,Fortis,DLCC,25000,1
 2021,Fortis,GOPAC,25000,1
 2021,NRG Energy,DLCC,25000,1
@@ -944,9 +945,9 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2018,American Gas Association,DGA,20350,2
 2018,Alliant Energy,DAGA,20000,2
 2018,American Gas Association,RGA,20000,1
+2018,Enbridge,RGA,20000,2
 2018,American Gas Association,RAGA,15350,2
 2018,Alliant Energy,RAGA,15000,1
-2018,Enbridge,RGA,15000,1
 2018,Enbridge,RSLC,15000,1
 2018,Southern Company,DAGA,15000,1
 2018,Southern Company,DLCC,12000,1
@@ -1079,7 +1080,6 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2017,Northwestern Energy,RGA,1000,1
 2017,AES Corporation,RGA,450,1
 2017,NRG Energy,DGA,350,1
-2017,PPL Corporation,RSLC,299,1
 2016,Duke Energy,RGA,340000,5
 2016,NextEra,RGA,253250,3
 2016,Duke Energy,DGA,250000,1
@@ -1123,6 +1123,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2016,CenterPoint Energy,RGA,35000,2
 2016,American Gas Association,DGA,30350,3
 2016,American Electric Power,DGA,30000,2
+2016,Enbridge,RGA,30000,2
 2016,FirstEnergy,RSLC,30000,1
 2016,Southern Company,DAGA,30000,2
 2016,NRG Energy,RGA,26350,6
@@ -1141,6 +1142,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2016,DTE Energy,RAGA,25000,1
 2016,Dominion Energy,GOPAC,25000,1
 2016,Edison Electric Institute,DAGA,25000,1
+2016,Enbridge,DGA,25000,2
 2016,Exelon,RSLC,25000,1
 2016,FirstEnergy,RGA,25000,1
 2016,Fortis,GOPAC,25000,1
@@ -1160,8 +1162,9 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2016,Dominion Energy,DAGA,15000,1
 2016,Entergy,RAGA,15000,1
 2016,Nuclear Energy Institute,DAGA,15000,1
-2016,Vistra Energy,DLCC,12500,1
+2016,Sempra Energy,DLCC,12500,1
 2016,Alta Gas,RGA,10000,1
+2016,Enbridge,RAGA,10000,1
 2016,Evergy,RGA,10000,1
 2016,NRG Energy,RSLC,10000,1
 2016,Puget Energy,RSLC,10000,1
@@ -1220,6 +1223,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2015,Avangrid,DGA,25000,1
 2015,CMS Energy,RGA,25000,1
 2015,CenterPoint Energy,RAGA,25000,1
+2015,Enbridge,DGA,25000,1
 2015,Exelon,RSLC,25000,1
 2015,FirstEnergy,RGA,25000,1
 2015,Fortis,DLCC,25000,1
@@ -1228,6 +1232,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2015,Xcel Energy,DLCC,25000,1
 2015,Edison Electric Institute,DLCC,22000,2
 2015,American Gas Association,DGA,20850,3
+2015,Enbridge,RGA,20450,2
 2015,American Gas Association,RGA,20000,1
 2015,Dominion Energy,DAGA,20000,2
 2015,Puget Energy,RSLC,20000,1
@@ -1243,7 +1248,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2015,NextEra,DAGA,15000,1
 2015,CMS Energy,RSLC,12500,2
 2015,Dominion Energy,DLCC,12500,2
-2015,Vistra Energy,DLCC,12500,1
+2015,Sempra Energy,DLCC,12500,1
 2015,WEC Energy,RSLC,12000,1
 2015,AES Corporation,GOPAC,10000,1
 2015,Alliant Energy,DAGA,10000,1
@@ -1286,9 +1291,9 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2014,Dominion Energy,DGA,100000,3
 2014,FirstEnergy,DGA,100000,4
 2014,Xcel Energy,DGA,100000,1
+2014,Entergy,RGA,90000,3
 2014,Southern Company,RAGA,85000,2
 2014,Eversource,DGA,75000,2
-2014,Entergy,RGA,65000,2
 2014,Duke Energy,RSLC,60000,3
 2014,Nuclear Energy Institute,RSLC,55000,2
 2014,Southern Company,RSLC,52500,3
@@ -1307,6 +1312,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2014,NextEra,RSLC,36145,6
 2014,WEC Energy,RGA,35900,3
 2014,CenterPoint Energy,RGA,35450,4
+2014,Enbridge,RGA,35450,3
 2014,Fortis,RSLC,35190,3
 2014,Alliant Energy,DLCC,30000,2
 2014,National Rural Electric Cooperative Association,DLCC,30000,2
@@ -1334,11 +1340,13 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2014,PPL Corporation,RGA,25000,1
 2014,Public Service Enterprise Group,RSLC,25000,1
 2014,Puget Energy,DGA,25000,1
-2014,Vistra Energy,DLCC,22500,2
+2014,Sempra Energy,DLCC,22500,2
 2014,WEC Energy,RSLC,22399,4
+2014,Sempra Energy,RAGA,22110,6
 2014,American Gas Association,DGA,20700,3
 2014,American Gas Association,GOPAC,20000,2
 2014,American Gas Association,RGA,20000,1
+2014,Enbridge,DGA,20000,2
 2014,NiSource,DGA,20000,1
 2014,American Electric Power,RSLC,17000,2
 2014,American Gas Association,RAGA,15350,2
@@ -1349,7 +1357,6 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2014,Duke Energy,DAGA,15000,1
 2014,Nuclear Energy Institute,RAGA,15000,1
 2014,Puget Energy,RSLC,15000,1
-2014,Sempra Energy,RAGA,15000,1
 2014,Sempra Energy,RSLC,13298,4
 2014,Alliant Energy,DAGA,10000,1
 2014,Alliant Energy,RAGA,10000,1
@@ -1361,7 +1368,6 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2014,Nuclear Energy Institute,DAGA,10000,1
 2014,Unitil,DGA,10000,1
 2014,WEC Energy,DGA,10000,1
-2014,Vistra Energy,RAGA,7110,5
 2014,FirstEnergy,DLCC,5000,1
 2014,PPL Corporation,DGA,5000,1
 2014,Puget Energy,DAGA,2500,1
@@ -1426,12 +1432,13 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2013,NRG Energy,DGA,20350,2
 2013,American Gas Association,DGA,20000,1
 2013,Dominion Energy,DAGA,20000,1
+2013,Enbridge,RGA,20000,1
 2013,NiSource,DGA,20000,1
 2013,American Electric Power,DGA,15000,1
 2013,Edison Electric Institute,DAGA,15000,1
 2013,Southern Company,DAGA,15000,1
 2013,American Gas Association,GOPAC,14500,3
-2013,Vistra Energy,DLCC,12500,1
+2013,Sempra Energy,DLCC,12500,1
 2013,Xcel Energy,RSLC,12265,2
 2013,Alliant Energy,DAGA,10000,1
 2013,Alliant Energy,DLCC,10000,1
@@ -1498,13 +1505,14 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2012,Xcel Energy,DGA,25000,1
 2012,Xcel Energy,RGA,25000,1
 2012,American Gas Association,RGA,20450,2
+2012,Enbridge,RGA,20450,3
 2012,American Gas Association,DGA,20350,2
 2012,WEC Energy,RGA,20000,2
 2012,Berkshire Hathaway Energy,RSLC,15000,2
 2012,Dominion Energy,DAGA,15000,1
 2012,Puget Energy,RGA,15000,1
 2012,Public Service Enterprise Group,DGA,13550,3
-2012,Vistra Energy,DLCC,12500,2
+2012,Sempra Energy,DLCC,12500,2
 2012,WEC Energy,RSLC,12500,2
 2012,Edison Electric Institute,DLCC,12000,1
 2012,Alliant Energy,DAGA,10000,1
@@ -1573,7 +1581,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2011,Exelon,RSLC,15000,1
 2011,Sempra Energy,RSLC,12799,3
 2011,Public Service Enterprise Group,RSLC,12500,2
-2011,Vistra Energy,DLCC,12500,1
+2011,Sempra Energy,DLCC,12500,1
 2011,American Gas Association,GOPAC,12285,2
 2011,American Electric Power,RSLC,10299,2
 2011,American Electric Power,DAGA,10000,1
@@ -1583,6 +1591,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2011,Xcel Energy,RGA,10000,1
 2011,Xcel Energy,RSLC,10000,1
 2011,Duke Energy,DAGA,5000,1
+2011,Enbridge,RGA,5000,1
 2011,Xcel Energy,DLCC,5000,1
 2011,Dominion Energy,RSLC,524,2
 2010,NextEra,RGA,750000,5
@@ -1630,7 +1639,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2010,Edison Electric Institute,RGA,15450,2
 2010,Sempra Energy,RSLC,15299,3
 2010,Nuclear Energy Institute,RSLC,12500,2
-2010,Vistra Energy,DLCC,12500,1
+2010,Sempra Energy,DLCC,12500,1
 2010,Nuclear Energy Institute,DLCC,12000,1
 2010,Alliant Energy,RSLC,10000,1
 2010,American Electric Power,DAGA,10000,1
@@ -1657,6 +1666,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2010,American Gas Association,RSLC,3500,1
 2010,WEC Energy,RSLC,2600,2
 2010,Edison Electric Institute,GOPAC,2500,1
+2010,Enbridge,RGA,450,1
 2009,Southern Company,RGA,225450,4
 2009,FirstEnergy,DGA,150100,3
 2009,Southern Company,DGA,135000,3
@@ -1694,7 +1704,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2009,Berkshire Hathaway Energy,RGA,15000,2
 2009,Exelon,DLCC,15000,1
 2009,Sempra Energy,RSLC,15000,2
-2009,Vistra Energy,DLCC,12500,1
+2009,Sempra Energy,DLCC,12500,1
 2009,Nuclear Energy Institute,DLCC,12000,1
 2009,Nuclear Energy Institute,RSLC,10299,3
 2009,AES Corporation,DGA,10000,1
@@ -1752,7 +1762,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2008,Edison Electric Institute,RGA,15000,1
 2008,Puget Energy,RGA,15000,1
 2008,Nuclear Energy Institute,DLCC,12000,1
-2008,Vistra Energy,DLCC,12000,1
+2008,Sempra Energy,DLCC,12000,1
 2008,Berkshire Hathaway Energy,RGA,10000,2
 2008,CMS Energy,DLCC,10000,1
 2008,DTE Energy,DLCC,10000,1
@@ -1768,6 +1778,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2008,Algonquin,DGA,4000,2
 2008,Public Service Enterprise Group,DGA,2750,2
 2008,Xcel Energy,DLCC,1000,1
+2008,Enbridge,RGA,900,2
 2008,Sempra Energy,RGA,900,2
 2008,American Electric Power,DLCC,750,1
 2008,Duke Energy,DGA,750,3
@@ -1910,7 +1921,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2004,Edison International,GOPAC,2500,1
 2004,Berkshire Hathaway Energy,DLCC,1000,1
 2004,American Electric Power,RGA,425,1
-2003,Duke Energy,RGA,60395,7
+2003,Duke Energy,RGA,35395,6
 2003,American Gas Association,RGA,26595,8
 2003,Edison Electric Institute,RGA,26185,6
 2003,Calpine,RGA,26140,4
