@@ -918,7 +918,6 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2018,Nuclear Energy Institute,RSLC,50000,1
 2018,Southern Company,RSLC,49163,7
 2018,Alliant Energy,DLCC,45350,3
-2018,CenterPoint Energy,RGA,40450,5
 2018,CenterPoint Energy,RSLC,40399,3
 2018,Vistra Energy,DLCC,37250,8
 2018,Vistra Energy,RSLC,36186,6
@@ -933,6 +932,7 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2018,AES Corporation,RGA,25000,1
 2018,Avangrid,DGA,25000,1
 2018,CenterPoint Energy,RAGA,25000,1
+2018,CenterPoint Energy,RGA,25000,1
 2018,Edison Electric Institute,DAGA,25000,1
 2018,Eversource,RGA,25000,1
 2018,FirstEnergy,RAGA,25000,1
@@ -1059,7 +1059,6 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2017,TXNM Energy,DLCC,12000,2
 2017,Vistra Energy,DGA,10350,2
 2017,Alta Gas,RGA,10000,1
-2017,CenterPoint Energy,RGA,10000,2
 2017,Cleco Corporate,DGA,10000,1
 2017,Entergy,DGA,10000,1
 2017,Entergy,RGA,10000,1
@@ -1203,9 +1202,9 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2015,Southern Company,DGA,50000,1
 2015,NextEra,RSLC,48112,10
 2015,Edison Electric Institute,RAGA,35815,4
-2015,CenterPoint Energy,RGA,35450,4
 2015,Alliant Energy,RSLC,35150,3
 2015,Atmos Energy,RSLC,35000,3
+2015,CenterPoint Energy,RGA,35000,3
 2015,Dominion Energy,RSLC,35000,2
 2015,Exelon,RGA,35000,2
 2015,Fortis,RSLC,35000,2

@@ -1894,9 +1894,6 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2018,RGA,TXNM Energy,TXNM Energy,"PNM RESOURCES, INC.",5000,2018-07-20,entity_simplified
 2018,RGA,Enbridge,"Spectra Energy, LLC",SPECTRA ENERGY PARTNERS LP,5000,2018-10-11,entity_normalized
 2018,RGA,Fortis,UNS Energy,UNISOURCE ENERGY CORPORATION,5000,2018-05-24,entity_simplified
-2018,RGA,CenterPoint Energy,Vectren,VECTREN CORPORATION EMPLOYEES FEDERAL PAC,5000,2018-03-06,entity_word_boundary
-2018,RGA,CenterPoint Energy,Vectren,VECTREN CORPORATION EMPLOYEES FEDERAL PAC,5000,2018-10-23,entity_word_boundary
-2018,RGA,CenterPoint Energy,Vectren,VECTREN CORPORATION EMPLOYEES FEDERAL PAC,5000,2018-12-20,entity_word_boundary
 2018,RSLC,Berkshire Hathaway Energy,Nevada Power Co,NEVADA POWER COMPANY DBA NV ENERGY,5000,2018-02-22,entity_simplified
 2018,RSLC,Xcel Energy,Xcel Energy Services,"XCEL ENERGY SERVICES, INC.",5000,2018-04-24,entity_simplified
 2018,DLCC,Fortis,ITC Midwest LLC,"ITC MIDWEST, LLC",2500,2018-11-01,entity_normalized
@@ -1929,7 +1926,6 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2018,RGA,Southern Company,Southern Company Services,SOUTHERN COMPANY SERVICES INC.,450,2018-10-26,entity_simplified
 2018,RGA,Spire,SPIRE MISSOURI INC,SPIRE MISSOURI INC.,450,2018-10-05,entity_simplified
 2018,RGA,Spire,SPIRE MISSOURI INC,SPIRE MISSOURI INC.,450,2018-10-29,entity_simplified
-2018,RGA,CenterPoint Energy,Vectren,VECTREN CORPORATION EMPLOYEES FEDERAL PAC,450,2018-11-02,entity_word_boundary
 2018,RSLC,Alliant Energy,Alliant Energy,"ALLIANT ENERGY CORPORATION SERVICES, INC.",399,2018-06-29,entity_simplified
 2018,RSLC,CenterPoint Energy,CenterPoint Energy Service,"CENTERPOINT ENERGY SERVICE COMPANY, LLC",399,2018-06-29,entity_simplified
 2018,RSLC,Vistra Energy,Vistra Corporate Services,"VISTRA CORPORATE SERVICES COMPANY, AS AGENT",398,2018-10-03,entity_simplified
@@ -2126,8 +2122,6 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2017,RGA,Salt River Project,Salt River Project,SALT RIVER PROJECT,5000,2017-04-07,entity_exact
 2017,RGA,Emera,TEPAC,TEPAC,5000,2017-01-25,entity_exact
 2017,RGA,Fortis,UNS Energy,UNISOURCE ENERGY CORPORATION,5000,2017-07-18,entity_simplified
-2017,RGA,CenterPoint Energy,Vectren,VECTREN CORPORATION EMPLOYEES FEDERAL PAC,5000,2017-10-31,entity_word_boundary
-2017,RGA,CenterPoint Energy,Vectren,VECTREN CORPORATION EMPLOYEES FEDERAL PAC,5000,2017-12-21,entity_word_boundary
 2017,RSLC,Pinnacle West Capital,Arizona Public Service Co,APS,5000,2017-05-16,entity_exact
 2017,RSLC,Xcel Energy,Xcel Energy Services,XCEL ENERGY SERVICES INC.,5000,2017-04-17,entity_exact
 2017,DGA,FirstEnergy,FirstEnergy,FIRSTENERGY CORPORATION,2500,2017-10-17,entity_simplified
@@ -2539,7 +2533,6 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2015,RGA,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,450,2015-11-13,entity_exact
 2015,RGA,Enbridge,"Spectra Energy, LLC",SPECTRA ENERGY,450,2015-10-15,entity_normalized
 2015,RGA,AES Corporation,AES Corporation,THE AES CORPORATION,450,2015-11-13,entity_exact
-2015,RGA,CenterPoint Energy,Vectren,VECTREN CORPORATION EMPLOYEES FEDERAL PAC,450,2015-10-28,entity_word_boundary
 2015,RGA,Xcel Energy,Xcel Energy,XCEL ENERGY,450,2015-10-15,entity_exact
 2015,RGA,Xcel Energy,Xcel Energy,XCEL ENERGY,450,2015-10-28,entity_exact
 2015,RGA,Xcel Energy,Xcel Energy,XCEL ENERGY,450,2015-10-28,entity_exact
@@ -2592,7 +2585,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2014,DGA,Dominion Energy,Dominion Resources,DOMINION RESOURCES,50000,2014-09-23,entity_exact
 2014,DGA,Entergy,Entergy,ENTERGY,50000,2014-06-06,entity_exact
 2014,DGA,Exelon,Exelon,EXELON BUSINESS SERVICES,50000,2014-05-08,entity_word_boundary
-2014,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,50000,2014-11-20,entity_simplified
+2014,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,50000,2014-11-20,entity_simplified
 2014,DGA,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,50000,2014-05-08,entity_exact
 2014,DGA,Exelon,Potomac Electric Power Co,PEPCO,50000,2014-05-20,entity_exact
 2014,DLCC,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,50000,2014-04-01,entity_exact
@@ -2623,7 +2616,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2014,DGA,American Electric Power,American Electric Power,AMERICAN ELECTRIC POWER,25000,2014-08-28,entity_exact
 2014,DGA,Dominion Energy,Dominion Resources,DOMINION RESOURCES,25000,2014-05-08,entity_exact
 2014,DGA,Dominion Energy,Dominion Resources,DOMINION RESOURCES,25000,2014-06-25,entity_exact
-2014,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,25000,2014-11-21,entity_simplified
+2014,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,25000,2014-11-21,entity_simplified
 2014,DGA,NRG Energy,NRG Energy,NRG ENERGY INC.,25000,2014-10-21,entity_simplified
 2014,DGA,Puget Energy,Puget Sound Energy Inc,PUGET SOUND ENERGY,25000,2014-09-16,entity_exact
 2014,DGA,Avangrid,UIL Holdings,UIL HOLDINGS CORPORATION,25000,2014-06-06,entity_exact
@@ -2806,12 +2799,12 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2013,RSLC,Edison Electric Institute,Edison Electric Institute,EDISON ELECTRIC INSTITUTE,50000,2013-03-28,entity_exact
 2013,RSLC,NextEra,Florida Power & Light Co,FLORIDA POWER AND LIGHT COMPANY,50000,2013-10-03,entity_exact
 2013,RSLC,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,50000,2013-03-14,entity_exact
-2013,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,40000,2013-07-16,entity_simplified
+2013,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,40000,2013-07-16,entity_simplified
 2013,RGA,NiSource,Nisource Corporate Services,NISOURCE CORPORATE SERVICES CO,40000,2013-03-29,entity_simplified
 2013,DGA,Exelon,Potomac Electric Power Co,PEPCO,35000,2013-05-22,entity_exact
 2013,RGA,NiSource,Northern Indiana Pub Serv Co,NORTHERN INDIANA PUBLIC SERVICE COMPANY,30000,2013-05-29,entity_exact
 2013,RSLC,American Gas Association,American Gas Association,AMERICAN GAS ASSOCIATION,30000,2013-01-31,entity_exact
-2013,DAGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE CO.,25000,2013-09-23,entity_simplified
+2013,DAGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE CO.,25000,2013-09-23,entity_simplified
 2013,DGA,AES Corporation,AES Corporation,AES CORPORATION,25000,2013-01-16,entity_exact
 2013,DGA,Avista Corporation,Avista Corporation,AVISTA CORP.,25000,2013-09-27,entity_simplified
 2013,DGA,Dominion Energy,Dominion Resources,DOMINION RESOURCES,25000,2013-04-23,entity_exact
@@ -2866,7 +2859,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2013,DGA,Ameren,Ameren Illinois Company,AMEREN ILLINOIS,10000,2013-07-02,entity_exact
 2013,DGA,Exelon,Commonwealth Edison Co,COMMONWEALTH EDISON COMPANY,10000,2013-06-28,entity_exact
 2013,DGA,WEC Energy,Integrys Energy Group,"INTEGRYS BUSINESS SUPPORT, LLC",10000,2013-06-19,entity_simplified
-2013,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,10000,2013-07-16,entity_simplified
+2013,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,10000,2013-07-16,entity_simplified
 2013,DLCC,Alliant Energy,Alliant Energy,ALLIANT ENERGY CORPORATION,10000,2013-01-23,entity_simplified
 2013,DLCC,Exelon,Exelon,EXELON GENERATION,10000,2013-12-04,entity_word_boundary
 2013,DLCC,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,10000,2013-10-25,entity_exact
@@ -2888,7 +2881,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2013,DAGA,Duke Energy,Duke Energy,DUKE ENERGY,5000,2013-09-23,entity_exact
 2013,DGA,Dominion Energy,"DOMINION ENERGY, INC. POLITICAL ACTION COMMITTEE - DOMINION PAC",DOMINION PAC,5000,2013-09-04,entity_exact
 2013,DGA,NextEra,NextEra,NEXTERA ENERGY RESOURCES,5000,2013-03-22,entity_word_boundary
-2013,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,5000,2013-03-28,entity_simplified
+2013,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,5000,2013-03-28,entity_simplified
 2013,DGA,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,5000,2013-05-10,entity_exact
 2013,DGA,Public Service Enterprise Group,PSEG Services Corp,PSEG SERVICES,5000,2013-12-17,entity_normalized
 2013,DLCC,Dominion Energy,Dominion Resources,"DOMINION RESOURCES, INC.",5000,2013-01-02,entity_simplified
@@ -2967,7 +2960,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2012,RSLC,Edison Electric Institute,Edison Electric Institute,EDISON ELECTRIC INSTITUTE,50000,2012-03-23,entity_exact
 2012,RSLC,NextEra,NextEra,"NEXTERA ENERGY, INC.",50000,2012-10-01,entity_word_boundary
 2012,RSLC,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,50000,2012-04-13,entity_exact
-2012,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,40000,2012-04-05,entity_simplified
+2012,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,40000,2012-04-05,entity_simplified
 2012,DGA,Dominion Energy,Dominion Resources,DOMINION RESOURCES,30000,2012-06-18,entity_exact
 2012,DAGA,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,25000,2012-07-10,entity_exact
 2012,DGA,AES Corporation,AES Corporation,AES CORPORATION,25000,2012-02-09,entity_exact
@@ -2975,7 +2968,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2012,DGA,American Electric Power,American Electric Power,AMERICAN ELECTRIC POWER AEP,25000,2012-11-01,entity_simplified
 2012,DGA,Dominion Energy,Dominion Resources,DOMINION RESOURCES,25000,2012-04-24,entity_exact
 2012,DGA,Edison Electric Institute,Edison Electric Institute,EDISON ELECTRIC INSTITUTE EEI,25000,2012-02-09,entity_simplified
-2012,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE CO.,25000,2012-01-06,entity_simplified
+2012,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE CO.,25000,2012-01-06,entity_simplified
 2012,DGA,NRG Energy,NRG Energy,NRG ENERGY INC.,25000,2012-03-16,entity_simplified
 2012,DGA,Alta Gas,WASHINGTON GAS LIGHT COMPANY,WASHINGTON GAS LIGHT COMPANY,25000,2012-07-17,entity_exact
 2012,DGA,Xcel Energy,Xcel Energy,XCEL ENERGY,25000,2012-08-21,entity_exact
@@ -3312,7 +3305,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2010,DAGA,Nuclear Energy Institute,Nuclear Energy Institute,NUCLEAR ENERGY INSTITUTE,10000,2010-10-18,entity_exact
 2010,DGA,Dominion Energy,Dominion Resources,DOMINION RESOURCES,10000,2010-01-21,entity_exact
 2010,DGA,NiSource,Nisource Corporate Services,NISOURCE CORPORATE SERVICES,10000,2010-09-22,entity_exact
-2010,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,10000,2010-10-20,entity_simplified
+2010,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,10000,2010-10-20,entity_simplified
 2010,DGA,Exelon,Potomac Electric Power Co,PEPCO,10000,2010-04-14,entity_exact
 2010,DGA,Puget Energy,Puget Sound Energy Inc,PUGET SOUND ENERGY,10000,2010-06-23,entity_exact
 2010,DLCC,Xcel Energy,XCEL ENERGY EMPLOYEE POLITICAL ACTION COMMITTEE (XPAC),XCEL ENERGY PAC,10000,2010-09-03,entity_exact
@@ -3439,7 +3432,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2009,DGA,AES Corporation,AES Corporation,AES CORPORATION,10000,2009-07-29,entity_exact
 2009,DGA,Calpine,Calpine,CALPINE CORPORATION,10000,2009-03-04,entity_simplified
 2009,DGA,Calpine,Calpine,CALPINE CORPORATION,10000,2009-12-15,entity_simplified
-2009,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,10000,2009-01-06,entity_simplified
+2009,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,10000,2009-01-06,entity_simplified
 2009,DGA,Exelon,Potomac Electric Power Co,PEPCO,10000,2009-03-04,entity_exact
 2009,DGA,Southern Company,Southern Company Services,"SOUTHERN COMPANY SERVICES, INC.",10000,2009-01-23,entity_simplified
 2009,DGA,Xcel Energy,Xcel Energy,XCEL ENERGY,10000,2009-02-03,entity_exact
@@ -3599,7 +3592,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2007,DGA,Dominion Energy,Dominion Resources,DOMINION RESOURCES,25000,2007-08-16,entity_exact
 2007,DGA,DTE Energy,DTE Energy,DTE ENERGY,25000,2007-08-03,entity_exact
 2007,DGA,Duke Energy,Duke Energy,DUKE ENERGY CORPORATION,25000,2007-10-09,entity_simplified
-2007,DGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,25000,2007-04-13,entity_simplified
+2007,DGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,25000,2007-04-13,entity_simplified
 2007,DGA,Puget Energy,Puget Sound Energy Inc,PUGET SOUND ENERGY,25000,2007-11-30,entity_exact
 2007,DGA,Xcel Energy,Xcel Energy,XCEL ENERGY,25000,2007-08-16,entity_exact
 2007,RGA,CenterPoint Energy,CenterPoint Energy Houston Electric,CENTERPOINT ENERGY,25000,2007-03-01,entity_exact
@@ -3657,7 +3650,7 @@ year,org_short,utility_parent_company,utility_entity_matched,contributor_name,am
 2006,DGA,NextEra,NextEra,"FPL ENERGY, LLC.",25000,2006-11-01,entity_simplified
 2006,RGA,Exelon,Exelon,EXELON CORPORATION,25000,2006-02-10,entity_simplified
 2006,RGA,NextEra,Florida Power & Light Co,FPL,25000,2006-04-13,entity_exact
-2006,RGA,Eversource,Eversource,NORTHEAST UTILITIES SERVICE COMPANY,25000,2006-06-30,entity_simplified
+2006,RGA,Eversource,Northeast Utilities,NORTHEAST UTILITIES SERVICE COMPANY,25000,2006-06-30,entity_simplified
 2006,RGA,Berkshire Hathaway Energy,"NV ENERGY, INC.",SIERRA PACIFIC RESOURCES,25000,2006-05-19,entity_exact
 2006,RSLC,Dominion Energy,Dominion Energy Services,"DOMINION RESOURCES SERVICES, INC.",25000,2006-06-16,entity_exact
 2006,RSLC,FirstEnergy,FirstEnergy,FIRSTENERGY CORP.,25000,2006-08-31,entity_simplified
