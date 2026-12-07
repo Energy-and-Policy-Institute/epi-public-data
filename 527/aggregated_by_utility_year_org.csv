@@ -1,35 +1,41 @@
 year,utility_parent_company,org_short,total_contributions_usd,n_contributions
-2026,NextEra,RGA,2610000,7
+2026,NextEra,RGA,2795000,11
 2026,NextEra,RSLC,947500,12
-2026,Southern Company,DGA,400000,2
-2026,Avangrid,DGA,360000,6
+2026,NextEra,DGA,934575,17
+2026,Southern Company,DGA,420000,3
+2026,Avangrid,DGA,375000,7
 2026,Dominion Energy,RSLC,350000,4
+2026,Dominion Energy,DGA,340000,4
 2026,Vistra Energy,DGA,335000,4
+2026,NextEra,RAGA,310000,6
+2026,Dominion Energy,DAGA,300000,2
 2026,Dominion Energy,RAGA,300000,2
-2026,Dominion Energy,DGA,290000,3
-2026,NextEra,DGA,277075,10
+2026,Southern Company,RGA,270000,3
 2026,Duke Energy,RSLC,267500,4
 2026,Pinnacle West Capital,DGA,265000,2
 2026,Pinnacle West Capital,GOPAC,255000,5
-2026,Duke Energy,GOPAC,250000,2
-2026,Southern Company,RGA,250000,2
+2026,Duke Energy,GOPAC,252226,3
 2026,Vistra Energy,RGA,250000,1
 2026,Vistra Energy,RSLC,241000,8
 2026,Dominion Energy,GOPAC,200000,3
 2026,Edison Electric Institute,DGA,175000,4
 2026,NextEra,GOPAC,171000,7
+2026,Xcel Energy,DGA,170000,6
+2026,Alliant Energy,DGA,150000,2
 2026,Dominion Energy,RGA,150000,1
 2026,Entergy,RGA,150000,2
+2026,Edison Electric Institute,RGA,145000,2
+2026,NRG Energy,DGA,145000,5
+2026,NRG Energy,RAGA,140000,5
 2026,American Electric Power,DGA,135000,3
 2026,Duke Energy,DGA,130000,3
-2026,NextEra,RAGA,130000,2
-2026,American Electric Power,RGA,125000,1
-2026,Dominion Energy,DAGA,125000,1
+2026,American Electric Power,RGA,125500,2
+2026,NiSource,DGA,125000,4
 2026,Southern Company,RSLC,125000,2
-2026,NRG Energy,DGA,120000,4
-2026,Xcel Energy,DGA,120000,5
+2026,Evergy,RGA,111000,2
 2026,Berkshire Hathaway Energy,RSLC,107500,2
 2026,Avangrid,RSLC,105000,2
+2026,Nuclear Energy Institute,RGA,104233,2
 2026,Berkshire Hathaway Energy,RGA,102000,3
 2026,Alliant Energy,RSLC,100000,1
 2026,Avangrid,DLCC,100000,1
@@ -37,54 +43,55 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2026,Berkshire Hathaway Energy,DGA,100000,2
 2026,Duke Energy,DLCC,100000,1
 2026,Duke Energy,RGA,100000,1
-2026,Edison Electric Institute,RGA,100000,1
 2026,Essential Utilities,RSLC,100000,3
+2026,NRG Energy,DAGA,100000,2
 2026,Nuclear Energy Institute,DGA,100000,1
-2026,Nuclear Energy Institute,RGA,100000,1
 2026,Vistra Energy,DLCC,100000,1
+2026,Fortis,DGA,95000,5
 2026,Exelon,DGA,90000,3
-2026,NRG Energy,RAGA,90000,4
+2026,National Grid,DGA,88000,5
 2026,AES Corporation,DGA,80000,3
 2026,Berkshire Hathaway Energy,RAGA,75000,2
 2026,NextEra,DLCC,75000,2
+2026,NiSource,RGA,75000,1
 2026,American Gas Association,RSLC,70000,3
-2026,Fortis,DGA,70000,4
 2026,Emera,GOPAC,65000,4
-2026,National Grid,DGA,60000,3
+2026,Enbridge,RAGA,65000,3
 2026,NextEra,DAGA,55000,2
+2026,Public Service Enterprise Group,DGA,55000,3
 2026,PG&E Corp,DAGA,54750,2
+2026,Xcel Energy,RGA,50500,2
+2026,American Electric Power,RAGA,50000,2
 2026,American Gas Association,RGA,50000,2
 2026,Dominion Energy,DLCC,50000,1
 2026,HOPE GAS INC,RGA,50000,1
-2026,NRG Energy,DAGA,50000,1
 2026,NRG Energy,RSLC,50000,2
 2026,Nuclear Energy Institute,DLCC,50000,1
 2026,Nuclear Energy Institute,RSLC,50000,1
 2026,OGE Energy Corp,RAGA,50000,1
 2026,OGE Energy Corp,RGA,50000,1
-2026,Xcel Energy,RGA,50000,1
 2026,Southern Company,DAGA,45675,1
 2026,Southwest Gas Holdings,GOPAC,45000,3
 2026,Edison Electric Institute,RSLC,40000,4
+2026,Xcel Energy,GOPAC,36000,3
 2026,American Electric Power,RSLC,35000,2
 2026,NRG Energy,DLCC,35000,2
-2026,Public Service Enterprise Group,DGA,35000,2
 2026,Xcel Energy,DLCC,35000,2
 2026,Xcel Energy,RSLC,30000,2
-2026,Xcel Energy,GOPAC,26000,2
+2026,Edison Electric Institute,DAGA,26000,2
 2026,Edison Electric Institute,DLCC,25600,3
 2026,Alliant Energy,DAGA,25000,1
 2026,Alliant Energy,RAGA,25000,1
 2026,Alliant Energy,RGA,25000,1
-2026,American Electric Power,RAGA,25000,1
 2026,American Gas Association,DGA,25000,1
 2026,Atmos Energy,RGA,25000,1
 2026,CMS Energy,RAGA,25000,1
-2026,Edison Electric Institute,DAGA,25000,1
+2026,Duke Energy,DAGA,25000,1
 2026,Edison Electric Institute,GOPAC,25000,1
 2026,Edison Electric Institute,RAGA,25000,1
-2026,Enbridge,RAGA,25000,1
+2026,Evergy,GOPAC,25000,1
 2026,Fortis,DLCC,25000,1
+2026,Fortis,RGA,25000,1
 2026,Pinnacle West Capital,RSLC,25000,1
 2026,Southern Company,GOPAC,25000,1
 2026,UGI Corp,DGA,25000,1
@@ -100,13 +107,17 @@ year,utility_parent_company,org_short,total_contributions_usd,n_contributions
 2026,Edison International,DLCC,15000,2
 2026,Emera,RAGA,15000,1
 2026,National Rural Electric Cooperative Association,DAGA,15000,1
-2026,NiSource,DGA,15000,2
-2026,Evergy,RGA,11000,1
+2026,PPL Corporation,RAGA,15000,1
+2026,Ameren,DGA,10000,1
+2026,American Electric Power,GOPAC,10000,1
+2026,CenterPoint Energy,DGA,10000,1
 2026,Emera,RSLC,10000,1
 2026,Southwest Gas Holdings,DGA,10000,1
+2026,Essential Utilities,RAGA,5000,1
 2026,Fortis,RAGA,5000,1
 2026,Southwest Gas Holdings,RSLC,5000,1
 2026,Black Hills Corporation,RSLC,2000,1
+2026,AES Corporation,RGA,500,1
 2025,Dominion Energy,DGA,825000,6
 2025,Dominion Energy,RAGA,800000,4
 2025,Edison Electric Institute,RGA,510036,2
